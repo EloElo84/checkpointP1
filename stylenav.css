@@ -1,0 +1,135 @@
+/*. {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}*/
+
+body{
+    font-family:poppins;
+    }
+
+header{
+    height: 250vh;
+    width: 100vw;
+    background-image: url('../projet HTML1/tribute-page-image.png');
+    background-size: cover;   
+}
+.navbar{
+    position: absolute;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.navbar a {
+    color: black;
+    text-decoration: none;
+    font-size:1em ;
+}
+
+.navbar .logo{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+
+
+.navbar ul {
+    display: flex;
+    list-style-type: none;
+    
+}
+
+.navbar ul li {
+    display: flex;
+    list-style-type: none;
+    margin: 0 20px;
+}
+
+.ptb_2{padding: 40px 0;}
+.ptb_3{padding: 10px 0;}
+.p_2{padding: 20px;}
+
+
+/*section about us*/
+.about_us{
+    display: flex;
+    height:400px ;
+}
+
+.about_us div{
+    flex: 1;
+}
+.about_us .about_us_img{
+    background-image: url('../projet HTML1/medecins.jpeg');
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-size: cover;
+    position: top;
+    
+} 
+.about_us_content{
+    background-color: black;
+    color: white;
+}
+
+.about_us_text{
+ font-size: 15px;}
+
+.about_us li{
+ padding: 10px 0;
+ border-bottom: 1px solid;
+}
+.about_us ul{
+  list-style-type: none;
+}
+
+/*section formulaire*/
+.container{
+    width: 80%;
+    max-width: 600px;
+    margin: 50px;
+    padding: 20px;
+    background-color:rgb(137, 138, 151) ;
+    box-shadow: 0 5px 10px rgb(0, 0, 0,0,2);
+} 
+
+.container h2{
+    text-align: center;
+    margin-bottom:20px ;
+    color: #333;
+}
+
+form input,
+form textarea{
+    display: block;
+    width: 50%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f7f7f7;
+    color: #d4d1d1;
+}
+
+form input:focus,
+form textarea:focus{
+    outline: none;
+    box-shadow: 0 0 5px #e1c4c4 ;
+}
+
+form button{
+    display:block;
+    width: 30%;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: rgb(18, 83, 83);
+    cursor: pointer;
+    transition:0.3S ease
+}
